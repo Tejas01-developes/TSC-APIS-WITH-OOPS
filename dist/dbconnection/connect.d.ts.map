@@ -1,0 +1,1 @@
+{"version":3,"file":"connect.d.ts","sourceRoot":"","sources":["../../src/dbconnection/connect.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,EAAE,EAAe,MAAM,SAAS,CAAC;AAK1C,cAAM,SAAS;IACX,OAAO,CAAC,MAAM,CAAa;IAC3B,OAAO,CAAC,QAAQ,CAAK;;IAOf,OAAO;IAWb,KAAK,IAAG,EAAE;CAMb;;AAED,wBAA8B"}
